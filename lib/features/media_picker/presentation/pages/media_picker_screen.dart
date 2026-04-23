@@ -6,7 +6,10 @@ class MediaPickerScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Media')),
+      appBar: AppBar(
+        title: const Text('Media Picker Screen'),
+        centerTitle: true,
+      ),
       body: const Center(child: Text('Media Picker Screen')),
     );
   }

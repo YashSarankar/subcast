@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../features/home/presentation/pages/home_screen.dart';
-import '../../features/device_discovery/presentation/pages/device_discovery_screen.dart';
+import '../../features/device_discovery/presentation/pages/device_screen.dart';
 import '../../features/media_picker/presentation/pages/media_picker_screen.dart';
-import '../../features/subtitles/presentation/pages/subtitles_screen.dart';
-import '../../features/casting/presentation/pages/casting_screen.dart';
+import '../../features/subtitles/presentation/pages/subtitle_picker_screen.dart';
+import '../../features/casting/presentation/pages/cast_screen.dart';
+import '../../features/subtitles/presentation/pages/subtitle_editor_screen.dart';
 
 final GoRouter router = GoRouter(
   initialLocation: '/home',
@@ -17,7 +18,7 @@ final GoRouter router = GoRouter(
     GoRoute(
       path: '/devices',
       name: 'devices',
-      builder: (context, state) => const DeviceDiscoveryScreen(),
+      builder: (context, state) => const DeviceScreen(),
     ),
     GoRoute(
       path: '/media',
@@ -27,12 +28,17 @@ final GoRouter router = GoRouter(
     GoRoute(
       path: '/subtitles',
       name: 'subtitles',
-      builder: (context, state) => const SubtitlesScreen(),
+      builder: (context, state) => const SubtitlePickerScreen(),
     ),
     GoRoute(
       path: '/cast',
       name: 'cast',
-      builder: (context, state) => const CastingScreen(),
+      builder: (context, state) => const CastScreen(),
+    ),
+    GoRoute(
+      path: '/editor',
+      name: 'editor',
+      builder: (context, state) => const SubtitleEditorScreen(),
     ),
   ],
 );
